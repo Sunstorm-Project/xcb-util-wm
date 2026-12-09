@@ -1,7 +1,7 @@
 PKG_CODE="SSTxcbw"
 VERSION="0.4.2"
 URL="https://xorg.freedesktop.org/archive/individual/lib/xcb-util-wm-0.4.2.tar.xz"
-SHA256=""
+SHA256="62c34e21d06264687faea7edbf63632c9f04d55e72114aa4a57bb95e4f888a0b"
 
 build_xcb_util_wm() {
     banner "Building: xcb-util-wm ${VERSION}"
